@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hello world, I'm Julienne-Duffy34
 
-<!--
-**Julienne-Duffy34/Julienne-Duffy34** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Security researcher. Probably debugging something.
 
-Here are some ideas to get you started:
+I'm a security researcher. Code is poetry.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Daily drivers
+
+- Lua, Python & pandas, TypeScript, React & Node.js, TypeScript & Next.js, SQL & PostgreSQL, Swift & iOS, C#
+
+## About me
+
+- 🌱 Learning Hungarian and Korean
+- 🔭 Currently building my dotfiles
+- 🎯 Interested in APIs and distributed systems
+
+## Spoken languages
+
+- Italian & Mandarin speaker
+
+_Happy coding!_
